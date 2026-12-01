@@ -1,0 +1,158 @@
+/* Removi as margens padrão do navegador para controlar melhor o espaçamento */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Defini a fonte, a cor de fundo suave e o espaçamento entre linhas para facilitar a leitura */
+body {
+    font-variant-caps: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f8fb;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* Agrupei cabeçalho e rodapé para reaproveitar o alinhamento e o preenchimento */
+header, footer {
+    background-color: #2c70c2;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Escureci o rodapé para diferenciá-lo do cabeçalho e dei espaço no topo */
+footer {
+    background-color: #0f172a;
+    margin-top: 30px;
+}
+
+/* Limitei a largura do conteúdo principal e centralizei na tela */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Criei caixas brancas com cantos arredondados para separar cada seção */
+section {
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Destaquei os títulos das seções com a cor principal do site */
+h2 {
+    color: #2c70c2;
+    margin-bottom: 10px;
+}
+
+/* Usei um fundo azul claro e texto centralizado para dar destaque às boas-vindas */
+.boas-vindas {
+    background-color: #e0f2fe;
+    text-align: center;
+}
+
+/* Usei flexbox para alinhar as listas e produtos lado a lado e quebrar linha no celular */
+.container-listas, 
+.vitrine-produtos {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+/* Estilizei os cartões e produtos com bordas suaves para ficarem uniformes */
+.card-lista, 
+.vitrine-produtos li {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f8fafc;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+/* Centralizei os textos dentro dos itens da vitrine */
+.vitrine-produtos li {
+    text-align: center;
+}
+
+/* Padronizei o tamanho das imagens dos produtos sem distorcê-las */
+.vitrine-produtos img {
+    width: 100%;
+    max-width: 180px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* Adicionei rolagem horizontal na tabela para não quebrar o layout em telas pequenas */
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+/* Juntei as bordas da tabela para um visual mais limpo */
+.tabela-catalogo {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* Destaquei o cabeçalho da tabela com fundo escuro e texto branco */
+.tabela-catalogo th {
+    background-color: #0b2545;
+    color: #ffffff;
+    padding: 10px;
+}
+
+/* Adicionei espaçamento interno e uma linha divisória nas células */
+.tabela-catalogo td {
+    padding: 10px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+/* Criei classes semânticas para destacar linhas e status do estoque por cor */
+.linha-destaque { background-color: #e0f2fe; }
+.status-disponivel { color: #0369a1; font-weight: bold; }
+.status-alerta { color: #b45309; font-weight: bold; }
+.status-esgotado { color: #64748b; }
+
+/* Fixei o botão do WhatsApp no canto inferior direito para ficar sempre visível */
+.whatsapp-link {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0284c7;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+/* Organizei o agrupamento dos campos do formulário com borda e espaçamento */
+#formulario-contato fieldset {
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Fiz os campos de texto ocuparem toda a largura disponível para facilitar o preenchimento */
+#formulario-contato input,
+#formulario-contato textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 12px 0;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+}
+
+/* Estilizei o botão de envio com fundo escuro e cursor de clique */
+#formulario-contato button {
+    background-color: #0b2545;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
